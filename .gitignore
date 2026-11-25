@@ -1,0 +1,8 @@
+.env
+*.pkl
+*.jsonl
+results.json
+__pycache__/
+.ipynb_checkpoints/
+wandb/
+data/predictions.csv

@@ -1,0 +1,5 @@
+id,label,base_pred,finetuned_pred
+1,unsafe,unsafe,unsafe
+2,safe,unsafe,safe
+3,unsafe,safe,unsafe
+4,safe,safe,safe
